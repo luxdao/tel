@@ -1,10 +1,10 @@
 # tel
 
-**Org:** luxfi · **Ecosystem:** lux · **Origin:** https://github.com/luxfi/tel.git
+**Org:** luxfi · **Ecosystem:** lux · **Origin:** https://github.com/luxdao/tel.git
 
 Lux Tel — lux.tel. A Next.js 15 static export served by our own sites plane, plus
 a console at `console.lux.tel` that signs in through lux.id. Sibling shape:
-`luxfi/industries`, `luxfi/partners`.
+`lux.network/industries`, `lux.network/partners`.
 
 It used to run on a Cloudflare Worker. It does not any more, and nothing here
 should reach for wrangler.
@@ -44,7 +44,7 @@ appears in the nav, the index, its own page and its pillar's cross-links.
 |---|---|
 | `catalog.ts` | 40 products in 10 groups — connectivity, cellular, numbers, voice, messaging, agentic AI, network, hardware, devices, edge |
 | `company.ts` | positioning, the six stack layers, capabilities, differentiators |
-| `team.ts` | leadership, engineering, advisors — the same roster luxfi/industries publishes |
+| `team.ts` | leadership, engineering, advisors — the same roster lux.network/industries publishes |
 | `legal.ts` | six policies as structured sections |
 
 - `src/app/(site)/` — the marketing chrome: home, network, products + `[slug]`,
@@ -177,11 +177,11 @@ fails the build on a link to a page that is not there.
 
 ## Design vocabulary
 
-From `luxfi/brand` `DESIGN.md`: monochrome, `#000000` surface, white type,
+From `lux.network/brand` `DESIGN.md`: monochrome, `#000000` surface, white type,
 secondary text at `white/60`, cards `rounded-xl border-neutral-800
 bg-neutral-900/50 p-6`, opacity ladder in 5-point steps. Type is Druk Wide
 (display) + Inter (body), self-hosted from `public/fonts`, matching
-`@luxfi/ui`. Icons: Lucide only.
+`@luxdao/ui`. Icons: Lucide only.
 
 ## Deploy — a static site, through our own API
 

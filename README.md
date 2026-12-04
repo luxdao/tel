@@ -1,6 +1,6 @@
 # tel
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/tel&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/tel&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/tel&ref=main&action=deploy)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/tel&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/tel&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/tel&ref=main&action=deploy)
 
 Lux Tel static site — telecommunications and satellite connectivity. Live at
 [lux.tel](https://lux.tel).
@@ -41,6 +41,6 @@ pnpm build && npx wrangler@3 deploy
 
 - Next.js 15, static export (`output: 'export'`)
 - Tailwind CSS
-- Lux type and color vocabulary per [luxfi/brand](https://github.com/luxfi/brand)
+- Lux type and color vocabulary per [lux.network/brand](https://github.com/luxdao/brand)
   `DESIGN.md` — Druk Wide headings, Inter body, monochrome on black
 - Icons from [Lucide](https://lucide.dev)

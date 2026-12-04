@@ -25,7 +25,7 @@
   }
 
   /* lux.exchange's paint, under the names it paints with. The exchange takes its
-     ladder from the Lux brand tokens (@luxfi/tokens `luxDark`: the ink and the
+     ladder from the Lux brand tokens (@luxdao/tokens `luxDark`: the ink and the
      ground, and the secondary rung at .65) and the rest from @hanzo/design (the
      card ground, the hairline and the focus colour), and these are the values
      that reach its page, measured on lux.exchange rather than read from either
@@ -72,7 +72,7 @@
 }
 
 /*
-  The component vocabulary from luxfi/brand DESIGN.md, named once so pages compose
+  The component vocabulary from lux.network/brand DESIGN.md, named once so pages compose
   it instead of restating class strings. The values are the brand's — #000000
   surface, white type, secondary at white/60, cards rounded-xl on neutral-800 over
   neutral-900/50, the opacity ladder in 5-point steps — and this is where they
